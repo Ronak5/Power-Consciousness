@@ -1,0 +1,51 @@
+# Universal Pattern Space Configuration
+# Defines all registered patterns and their default settings
+
+version: "1.0.0"
+namespace: "power_consciousness"
+
+patterns:
+  # Base consciousness pattern
+  PowerConsciousnessPattern:
+    module: "patterns.consciousness.power_consciousness"
+    class: "PowerConsciousnessPattern"
+    defaults:
+      power_level: 100
+      awareness_level: 100
+    description: "Core pattern for modeling conscious power dynamics"
+    tags: ["consciousness", "power", "base"]
+
+  # Focused consciousness - single task concentration
+  FocusedConsciousnessPattern:
+    module: "patterns.examples.focused_consciousness"
+    class: "FocusedConsciousnessPattern"
+    defaults:
+      power_level: 100
+      awareness_level: 100
+      focus_multiplier: 2.0
+    description: "Concentrates all power on a single intention"
+    tags: ["consciousness", "focused", "specialized"]
+
+  # Distributed consciousness - multi-domain awareness
+  DistributedConsciousnessPattern:
+    module: "patterns.examples.distributed_consciousness"
+    class: "DistributedConsciousnessPattern"
+    defaults:
+      power_level: 100
+      awareness_level: 100
+      max_domains: 5
+    description: "Spreads awareness across multiple domains"
+    tags: ["consciousness", "distributed", "multi-task"]
+
+# Registry settings
+registry:
+  auto_register: true
+  allow_overwrite: false
+  validate_on_register: true
+
+# Logging configuration
+logging:
+  enabled: true
+  log_actions: true
+  log_state_changes: true
+  retention_days: 30

@@ -1,0 +1,29 @@
+# Default Configuration for Power Consciousness Framework
+
+# Pattern defaults
+pattern:
+  initial_power: 100
+  initial_awareness: 100
+  max_power: 100
+  min_power: 0
+  recharge_rate: 25
+  energy_decay: 0
+
+# Action costs
+actions:
+  sense: 5
+  act_base: 10
+  set_intention: 0
+  recharge: 0
+
+# Consciousness settings
+consciousness:
+  enable_logging: true
+  max_history_size: 1000
+  auto_deactivate_on_zero_power: false
+
+# Registry settings
+registry:
+  auto_cleanup: true
+  instance_timeout_minutes: 60
+  max_instances: 100
